@@ -1,0 +1,51 @@
+[submodule "files/pdf"]
+	path = files/pdf
+	url = https://github.com/chirag127/oriz-tools-files-pdf.git
+[submodule "converters/convert"]
+	path = converters/convert
+	url = https://github.com/chirag127/oriz-convert.git
+[submodule "web-dev/json"]
+	path = web-dev/json
+	url = https://github.com/chirag127/oriz-json.git
+[submodule "web-dev/dev"]
+	path = web-dev/dev
+	url = https://github.com/chirag127/oriz-dev.git
+[submodule "text/md"]
+	path = text/md
+	url = https://github.com/chirag127/oriz-md.git
+[submodule "text/case"]
+	path = text/case
+	url = https://github.com/chirag127/oriz-case.git
+[submodule "security/hash"]
+	path = security/hash
+	url = https://github.com/chirag127/oriz-hash.git
+[submodule "generators/qr"]
+	path = generators/qr
+	url = https://github.com/chirag127/oriz-qr.git
+[submodule "generators/name"]
+	path = generators/name
+	url = https://github.com/chirag127/oriz-name.git
+[submodule "design/color"]
+	path = design/color
+	url = https://github.com/chirag127/oriz-color.git
+[submodule "design/palette-ai"]
+	path = design/palette-ai
+	url = https://github.com/chirag127/oriz-palette-ai.git
+[submodule "design/diagram"]
+	path = design/diagram
+	url = https://github.com/chirag127/oriz-diagram.git
+[submodule "media/img"]
+	path = media/img
+	url = https://github.com/chirag127/oriz-tools-media-img.git
+[submodule "productivity/invoice"]
+	path = productivity/invoice
+	url = https://github.com/chirag127/oriz-invoice.git
+[submodule "productivity/resume"]
+	path = productivity/resume
+	url = https://github.com/chirag127/oriz-resume.git
+[submodule "ai/persona"]
+	path = ai/persona
+	url = https://github.com/chirag127/oriz-persona.git
+[submodule "ai/muse"]
+	path = ai/muse
+	url = https://github.com/chirag127/oriz-muse.git
