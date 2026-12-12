@@ -43,9 +43,3 @@
 [submodule "productivity/resume"]
 	path = productivity/resume
 	url = https://github.com/chirag127/oriz-resume.git
-[submodule "ai/persona"]
-	path = ai/persona
-	url = https://github.com/chirag127/oriz-persona.git
-[submodule "ai/muse"]
-	path = ai/muse
-	url = https://github.com/chirag127/oriz-muse.git
