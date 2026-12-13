@@ -43,3 +43,6 @@
 [submodule "productivity/resume"]
 	path = productivity/resume
 	url = https://github.com/chirag127/oriz-resume.git
+[submodule "media/tts"]
+	path = media/tts
+	url = https://github.com/chirag127/oriz-tts.git
