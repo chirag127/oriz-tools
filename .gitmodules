@@ -1,48 +1,48 @@
 [submodule "files/pdf"]
-	path = files/pdf
+	path = subs/oriz-tools-files-pdf
 	url = https://github.com/chirag127/oriz-tools-files-pdf.git
 [submodule "converters/convert"]
-	path = converters/convert
+	path = subs/oriz-tools-converters-convert
 	url = https://github.com/chirag127/oriz-tools-converters-convert.git
 [submodule "web-dev/json"]
-	path = web-dev/json
+	path = subs/oriz-tools-web-dev-json
 	url = https://github.com/chirag127/oriz-tools-web-dev-json.git
 [submodule "web-dev/dev"]
-	path = web-dev/dev
+	path = subs/oriz-tools-web-dev-dev
 	url = https://github.com/chirag127/oriz-tools-web-dev-dev.git
 [submodule "text/md"]
-	path = text/md
+	path = subs/oriz-tools-text-md
 	url = https://github.com/chirag127/oriz-tools-text-md.git
 [submodule "text/case"]
-	path = text/case
+	path = subs/oriz-tools-text-case
 	url = https://github.com/chirag127/oriz-tools-text-case.git
 [submodule "security/hash"]
-	path = security/hash
+	path = subs/oriz-tools-security-hash
 	url = https://github.com/chirag127/oriz-tools-security-hash.git
 [submodule "generators/qr"]
-	path = generators/qr
+	path = subs/oriz-tools-generators-qr
 	url = https://github.com/chirag127/oriz-tools-generators-qr.git
 [submodule "generators/name"]
-	path = generators/name
+	path = subs/oriz-tools-generators-name
 	url = https://github.com/chirag127/oriz-tools-generators-name.git
 [submodule "design/color"]
-	path = design/color
+	path = subs/oriz-tools-design-color
 	url = https://github.com/chirag127/oriz-tools-design-color.git
 [submodule "design/palette-ai"]
-	path = design/palette-ai
+	path = subs/oriz-tools-design-palette-ai
 	url = https://github.com/chirag127/oriz-tools-design-palette-ai.git
 [submodule "design/diagram"]
-	path = design/diagram
+	path = subs/oriz-tools-design-diagram
 	url = https://github.com/chirag127/oriz-tools-design-diagram.git
 [submodule "media/img"]
-	path = media/img
+	path = subs/oriz-tools-media-img
 	url = https://github.com/chirag127/oriz-tools-media-img.git
 [submodule "productivity/invoice"]
-	path = productivity/invoice
+	path = subs/oriz-tools-productivity-invoice
 	url = https://github.com/chirag127/oriz-tools-productivity-invoice.git
 [submodule "productivity/resume"]
-	path = productivity/resume
+	path = subs/oriz-tools-productivity-resume
 	url = https://github.com/chirag127/oriz-tools-productivity-resume.git
 [submodule "media/tts"]
-	path = media/tts
+	path = subs/oriz-tools-media-tts
 	url = https://github.com/chirag127/oriz-tools-media-tts.git
