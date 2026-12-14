@@ -1,0 +1,136 @@
+{
+  "$schema": "https://oriz.in/oriz.schema.json",
+  "name": "Tools",
+  "path": "/tools/",
+  "category": "tools",
+  "description": "Category repo for ORIZ tools. Status: Coming soon.",
+  "status": "live",
+  "icon": "folder",
+  "items": [
+    {
+      "name": "ai",
+      "path": "/tools/ai/",
+      "status": "live"
+    },
+    {
+      "name": "audio",
+      "path": "/tools/audio/",
+      "status": "live"
+    },
+    {
+      "name": "calc",
+      "path": "/tools/calc/",
+      "status": "live"
+    },
+    {
+      "name": "convert",
+      "path": "/tools/convert/",
+      "status": "live"
+    },
+    {
+      "name": "converters convert",
+      "path": "/tools/converters-convert/",
+      "status": "live"
+    },
+    {
+      "name": "design",
+      "path": "/tools/design/",
+      "status": "live"
+    },
+    {
+      "name": "design color",
+      "path": "/tools/design-color/",
+      "status": "live"
+    },
+    {
+      "name": "design diagram",
+      "path": "/tools/design-diagram/",
+      "status": "live"
+    },
+    {
+      "name": "dev",
+      "path": "/tools/dev/",
+      "status": "live"
+    },
+    {
+      "name": "files",
+      "path": "/tools/files/",
+      "status": "live"
+    },
+    {
+      "name": "files pdf",
+      "path": "/tools/files-pdf/",
+      "status": "live"
+    },
+    {
+      "name": "generators qr",
+      "path": "/tools/generators-qr/",
+      "status": "live"
+    },
+    {
+      "name": "images",
+      "path": "/tools/images/",
+      "status": "live"
+    },
+    {
+      "name": "media img",
+      "path": "/tools/media-img/",
+      "status": "live"
+    },
+    {
+      "name": "media tts",
+      "path": "/tools/media-tts/",
+      "status": "live"
+    },
+    {
+      "name": "productivity invoice",
+      "path": "/tools/productivity-invoice/",
+      "status": "live"
+    },
+    {
+      "name": "productivity resume",
+      "path": "/tools/productivity-resume/",
+      "status": "live"
+    },
+    {
+      "name": "security",
+      "path": "/tools/security/",
+      "status": "live"
+    },
+    {
+      "name": "security hash",
+      "path": "/tools/security-hash/",
+      "status": "live"
+    },
+    {
+      "name": "text",
+      "path": "/tools/text/",
+      "status": "live"
+    },
+    {
+      "name": "text md",
+      "path": "/tools/text-md/",
+      "status": "live"
+    },
+    {
+      "name": "video",
+      "path": "/tools/video/",
+      "status": "live"
+    },
+    {
+      "name": "web",
+      "path": "/tools/web/",
+      "status": "live"
+    },
+    {
+      "name": "web dev dev",
+      "path": "/tools/web-dev-dev/",
+      "status": "live"
+    },
+    {
+      "name": "web dev json",
+      "path": "/tools/web-dev-json/",
+      "status": "live"
+    }
+  ]
+}
