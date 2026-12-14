@@ -13,24 +13,15 @@
 [submodule "text/md"]
 	path = subs/oriz-tools-text-md
 	url = https://github.com/chirag127/oriz-tools-text-md.git
-[submodule "text/case"]
-	path = subs/oriz-tools-text-case
-	url = https://github.com/chirag127/oriz-tools-text-case.git
 [submodule "security/hash"]
 	path = subs/oriz-tools-security-hash
 	url = https://github.com/chirag127/oriz-tools-security-hash.git
 [submodule "generators/qr"]
 	path = subs/oriz-tools-generators-qr
 	url = https://github.com/chirag127/oriz-tools-generators-qr.git
-[submodule "generators/name"]
-	path = subs/oriz-tools-generators-name
-	url = https://github.com/chirag127/oriz-tools-generators-name.git
 [submodule "design/color"]
 	path = subs/oriz-tools-design-color
 	url = https://github.com/chirag127/oriz-tools-design-color.git
-[submodule "design/palette-ai"]
-	path = subs/oriz-tools-design-palette-ai
-	url = https://github.com/chirag127/oriz-tools-design-palette-ai.git
 [submodule "design/diagram"]
 	path = subs/oriz-tools-design-diagram
 	url = https://github.com/chirag127/oriz-tools-design-diagram.git
