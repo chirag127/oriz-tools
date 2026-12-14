@@ -1,0 +1,38 @@
+---
+import BaseLayout from '~/layouts/BaseLayout.astro';
+
+const tools = [
+  { name: 'Converters', repo: 'oriz-tools-converters-convert', about: 'Convert files and units.' },
+  { name: 'Color', repo: 'oriz-tools-design-color', about: 'Color pickers and converters.' },
+  { name: 'Diagram', repo: 'oriz-tools-design-diagram', about: 'Draw diagrams.' },
+  { name: 'Palette AI', repo: 'oriz-tools-design-palette-ai', about: 'Build color palettes.' },
+  { name: 'PDF', repo: 'oriz-tools-files-pdf', about: 'Edit and merge PDF files.' },
+  { name: 'Name generator', repo: 'oriz-tools-generators-name', about: 'Generate names.' },
+  { name: 'QR codes', repo: 'oriz-tools-generators-qr', about: 'Make QR codes.' },
+  { name: 'Images', repo: 'oriz-tools-media-img', about: 'Resize and convert images.' },
+  { name: 'Text to speech', repo: 'oriz-tools-media-tts', about: 'Read text aloud.' },
+  { name: 'Invoice', repo: 'oriz-tools-productivity-invoice', about: 'Create invoices.' },
+  { name: 'Resume', repo: 'oriz-tools-productivity-resume', about: 'Build a resume.' },
+  { name: 'Hash', repo: 'oriz-tools-security-hash', about: 'Compute file and text hashes.' },
+  { name: 'Text case', repo: 'oriz-tools-text-case', about: 'Change text case.' },
+  { name: 'Markdown', repo: 'oriz-tools-text-md', about: 'Write and preview Markdown.' },
+  { name: 'Dev tools', repo: 'oriz-tools-web-dev-dev', about: 'Handy tools for developers.' },
+  { name: 'JSON', repo: 'oriz-tools-web-dev-json', about: 'Format and check JSON.' },
+];
+---
+
+<BaseLayout title="Tools">
+  <main class="mx-auto w-full max-w-4xl px-4 py-8">
+    <h1 class="text-3xl font-bold tracking-tight">Tools</h1>
+    <p class="mt-2 text-lg text-muted-foreground">Free tools that run in your browser. Each tool is its own repo.</p>
+    <ul class="mt-6 grid gap-4 sm:grid-cols-2">
+      {tools.map((t) => (
+        <li class="rounded-lg border p-4">
+          <h2 class="text-xl font-semibold">{t.name}</h2>
+          <p class="text-muted-foreground">{t.about}</p>
+          <a class="underline underline-offset-4" href={`https://github.com/chirag127/${t.repo}`}>{t.repo}</a>
+        </li>
+      ))}
+    </ul>
+  </main>
+</BaseLayout>
