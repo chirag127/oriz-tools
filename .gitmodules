@@ -46,3 +46,39 @@
 [submodule "media/tts"]
 	path = subs/oriz-tools-media-tts
 	url = https://github.com/chirag127/oriz-tools-media-tts.git
+[submodule "subs/oriz-tools-files"]
+	path = subs/oriz-tools-files
+	url = https://github.com/chirag127/oriz-tools-files.git
+[submodule "subs/oriz-tools-web"]
+	path = subs/oriz-tools-web
+	url = https://github.com/chirag127/oriz-tools-web.git
+[submodule "subs/oriz-tools-convert"]
+	path = subs/oriz-tools-convert
+	url = https://github.com/chirag127/oriz-tools-convert.git
+[submodule "subs/oriz-tools-audio"]
+	path = subs/oriz-tools-audio
+	url = https://github.com/chirag127/oriz-tools-audio.git
+[submodule "subs/oriz-tools-video"]
+	path = subs/oriz-tools-video
+	url = https://github.com/chirag127/oriz-tools-video.git
+[submodule "subs/oriz-tools-security"]
+	path = subs/oriz-tools-security
+	url = https://github.com/chirag127/oriz-tools-security.git
+[submodule "subs/oriz-tools-calc"]
+	path = subs/oriz-tools-calc
+	url = https://github.com/chirag127/oriz-tools-calc.git
+[submodule "subs/oriz-tools-images"]
+	path = subs/oriz-tools-images
+	url = https://github.com/chirag127/oriz-tools-images.git
+[submodule "subs/oriz-tools-ai"]
+	path = subs/oriz-tools-ai
+	url = https://github.com/chirag127/oriz-tools-ai.git
+[submodule "subs/oriz-tools-design"]
+	path = subs/oriz-tools-design
+	url = https://github.com/chirag127/oriz-tools-design.git
+[submodule "subs/oriz-tools-dev"]
+	path = subs/oriz-tools-dev
+	url = https://github.com/chirag127/oriz-tools-dev.git
+[submodule "subs/oriz-tools-text"]
+	path = subs/oriz-tools-text
+	url = https://github.com/chirag127/oriz-tools-text.git

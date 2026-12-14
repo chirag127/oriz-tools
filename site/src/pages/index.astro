@@ -1,38 +1,37 @@
 ---
 import BaseLayout from '~/layouts/BaseLayout.astro';
+import ToolSearch from '~/components/ToolSearch.tsx';
+import { allTools, subs } from '~/data/tools';
 
-const tools = [
-  { name: 'Converters', repo: 'oriz-tools-converters-convert', about: 'Convert files and units.' },
-  { name: 'Color', repo: 'oriz-tools-design-color', about: 'Color pickers and converters.' },
-  { name: 'Diagram', repo: 'oriz-tools-design-diagram', about: 'Draw diagrams.' },
-  { name: 'Palette AI', repo: 'oriz-tools-design-palette-ai', about: 'Build color palettes.' },
-  { name: 'PDF', repo: 'oriz-tools-files-pdf', about: 'Edit and merge PDF files.' },
-  { name: 'Name generator', repo: 'oriz-tools-generators-name', about: 'Generate names.' },
-  { name: 'QR codes', repo: 'oriz-tools-generators-qr', about: 'Make QR codes.' },
-  { name: 'Images', repo: 'oriz-tools-media-img', about: 'Resize and convert images.' },
-  { name: 'Text to speech', repo: 'oriz-tools-media-tts', about: 'Read text aloud.' },
-  { name: 'Invoice', repo: 'oriz-tools-productivity-invoice', about: 'Create invoices.' },
-  { name: 'Resume', repo: 'oriz-tools-productivity-resume', about: 'Build a resume.' },
-  { name: 'Hash', repo: 'oriz-tools-security-hash', about: 'Compute file and text hashes.' },
-  { name: 'Text case', repo: 'oriz-tools-text-case', about: 'Change text case.' },
-  { name: 'Markdown', repo: 'oriz-tools-text-md', about: 'Write and preview Markdown.' },
-  { name: 'Dev tools', repo: 'oriz-tools-web-dev-dev', about: 'Handy tools for developers.' },
-  { name: 'JSON', repo: 'oriz-tools-web-dev-json', about: 'Format and check JSON.' },
-];
+const subCards = subs.map((s) => ({ id: s.id, name: s.name, about: s.about, path: s.path, count: s.tools.length }));
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: 'Free online tools',
+  url: 'https://oriz.in/tools/',
+  hasPart: subs.map((s) => ({ '@type': 'CollectionPage', name: s.name, url: `https://oriz.in${s.path}` })),
+};
 ---
 
-<BaseLayout title="Tools">
-  <main class="mx-auto w-full max-w-4xl px-4 py-8">
-    <h1 class="text-3xl font-bold tracking-tight">Tools</h1>
-    <p class="mt-2 text-lg text-muted-foreground">Free tools that run in your browser. Each tool is its own repo.</p>
-    <ul class="mt-6 grid gap-4 sm:grid-cols-2">
-      {tools.map((t) => (
-        <li class="rounded-lg border p-4">
-          <h2 class="text-xl font-semibold">{t.name}</h2>
-          <p class="text-muted-foreground">{t.about}</p>
-          <a class="underline underline-offset-4" href={`https://github.com/chirag127/${t.repo}`}>{t.repo}</a>
-        </li>
-      ))}
-    </ul>
+<BaseLayout title="Free online tools" description={`${allTools.length} free tools that run in your browser: PDF, images, video, audio, text, developer, design, convert, calculators, security, AI and web.`}>
+  <main class="mx-auto w-full max-w-6xl px-4 py-8">
+    <h1 class="text-3xl font-bold tracking-tight">Free online tools</h1>
+    <p class="mt-2 text-lg text-muted-foreground">Everything runs in your browser. Your files stay on your device. Nothing is uploaded.</p>
+    <div class="mt-6">
+      <ToolSearch client:load tools={allTools} subs={subCards} />
+    </div>
+    <h2 class="mt-12 text-2xl font-semibold">Browse by group</h2>
+    {subs.map((s) => (
+      <section class="mt-6" aria-labelledby={`g-${s.id}`}>
+        <h3 id={`g-${s.id}`} class="text-xl font-semibold"><a class="underline-offset-4 hover:underline" href={s.path}>{s.name}</a></h3>
+        <ul class="mt-2 flex flex-wrap gap-2">
+          {s.tools.map((t) => (
+            <li><a class="inline-block rounded-full border px-3 py-1 text-sm hover:bg-muted" href={t.path}>{t.name}</a></li>
+          ))}
+        </ul>
+      </section>
+    ))}
+    <p class="mt-10 text-muted-foreground">Looking for finance calculators such as EMI, SIP and tax? They live in <a class="underline underline-offset-4" href="/money/">Money</a>.</p>
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   </main>
 </BaseLayout>
