@@ -1,19 +1,52 @@
 ---
+// Tools hub layout: the kit PageFrame with this site's header, sidebar (the 12 tool groups) and footer.
 import '~/styles/global.css';
-import Base from '@chirag127/oriz-shell/BaseLayout.astro';
-import Footer from '@chirag127/oriz-shell/Footer.astro';
-import Header from '@chirag127/oriz-shell/Header.astro';
+import PageFrame from '@chirag127/oriz-shell/PageFrame.astro';
+import { allTools, subs } from '~/data/tools';
 
-interface Props { title?: string; description?: string }
-const { title = 'Tools', description = 'ORIZ tools hub: free browser tools for files, text, design, security and more.' } = Astro.props;
-const nav = [
-  { label: 'Tools', href: '/tools/' },
+interface Props { title?: string; description?: string; jsonLd?: Record<string, unknown>[] }
+const {
+  title = 'Tools',
+  description = 'ORIZ tools hub: free browser tools for files, text, design, security and more.',
+  jsonLd = [],
+} = Astro.props;
+
+const group = (ids: string[]) => ids.flatMap((id) => subs.filter((s) => s.id === id)).map((s) => ({ label: s.name, href: s.path }));
+const sidebar = {
+  label: 'Tool groups',
+  items: [{ label: 'All tools', href: '/tools/' }],
+  groups: [
+    { label: 'Files and media', items: group(['files', 'images', 'video', 'audio']) },
+    { label: 'Text and code', items: group(['text', 'dev', 'web']) },
+    { label: 'Design and numbers', items: group(['design', 'convert', 'calc']) },
+    { label: 'Privacy and AI', items: group(['security', 'ai']) },
+  ],
+};
+const nav = [{ label: 'All tools', href: '/tools/' }];
+const searchItems = allTools.map((t) => ({ label: t.name, href: t.path, group: t.subName }));
+const more = [
   { label: 'Guides', href: '/read/' },
+  { label: 'Money calculators', href: '/money/' },
 ];
 ---
 
-<Base title={title} description={description} siteName="ORIZ Tools" siteUrl="https://oriz.in" jsonLd={[]}>
-  <Header slot="header" name="ORIZ Tools" homeHref="/tools/" section="Tools" nav={nav} />
+<PageFrame
+  title={title}
+  description={description}
+  siteName="Oriz Tools"
+  siteUrl="https://oriz.in"
+  jsonLd={jsonLd}
+  header={{ name: 'Oriz Tools', homeHref: '/tools/', section: 'Tools', nav, searchItems }}
+  sidebar={sidebar}
+  footer={{
+    name: 'Oriz Tools',
+    blurb: 'Free tools that run in your browser.',
+    sectionTitle: 'Tool groups',
+    links: subs.map((s) => ({ label: s.name, href: s.path })),
+    toolsTitle: 'Read',
+    tools: more,
+    credit: 'Tools run on your device.',
+  }}
+>
   <slot />
-  <Footer slot="footer" name="ORIZ Tools" blurb="Free tools that run in your browser." sectionTitle="Tools" links={nav} toolsTitle="Tools" tools={[]} more={[]} credit="Tools run on your device." />
-</Base>
+</PageFrame>

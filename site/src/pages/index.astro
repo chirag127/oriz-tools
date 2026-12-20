@@ -1,9 +1,44 @@
 ---
+import CardGrid from '@chirag127/oriz-shell/CardGrid.astro';
+import {
+  ArrowLeftRightIcon,
+  AudioLinesIcon,
+  CalculatorIcon,
+  CodeIcon,
+  FileTextIcon,
+  GlobeIcon,
+  ImageIcon,
+  PaletteIcon,
+  ShieldIcon,
+  SparklesIcon,
+  TypeIcon,
+  VideoIcon,
+} from 'lucide-react';
 import BaseLayout from '~/layouts/BaseLayout.astro';
-import ToolSearch from '~/components/ToolSearch.tsx';
 import { allTools, subs } from '~/data/tools';
 
-const subCards = subs.map((s) => ({ id: s.id, name: s.name, about: s.about, path: s.path, count: s.tools.length }));
+const icons = {
+  files: FileTextIcon,
+  images: ImageIcon,
+  video: VideoIcon,
+  audio: AudioLinesIcon,
+  text: TypeIcon,
+  dev: CodeIcon,
+  design: PaletteIcon,
+  convert: ArrowLeftRightIcon,
+  calc: CalculatorIcon,
+  security: ShieldIcon,
+  ai: SparklesIcon,
+  web: GlobeIcon,
+} as const;
+const cards = subs.map((s) => ({
+  title: s.name,
+  href: s.path,
+  description: s.about,
+  icon: icons[s.id as keyof typeof icons],
+  badge: `${s.tools.length} tools`,
+  arrow: true,
+}));
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'CollectionPage',
@@ -13,25 +48,40 @@ const jsonLd = {
 };
 ---
 
-<BaseLayout title="Free online tools" description={`${allTools.length} free tools that run in your browser: PDF, images, video, audio, text, developer, design, convert, calculators, security, AI and web.`}>
-  <main class="mx-auto w-full max-w-6xl px-4 py-8">
-    <h1 class="text-3xl font-bold tracking-tight">Free online tools</h1>
-    <p class="mt-2 text-lg text-muted-foreground">Everything runs in your browser. Your files stay on your device. Nothing is uploaded.</p>
-    <div class="mt-6">
-      <ToolSearch client:load tools={allTools} subs={subCards} />
-    </div>
-    <h2 class="mt-12 text-2xl font-semibold">Browse by group</h2>
-    {subs.map((s) => (
+<BaseLayout
+  title="Free online tools"
+  description={`${allTools.length} free tools that run in your browser: PDF, images, video, audio, text, developer, design, convert, calculators, security, AI and web.`}
+  jsonLd={[jsonLd]}
+>
+  <h1 class="text-3xl font-bold tracking-tight">Free online tools</h1>
+  <p class="mt-2 text-lg text-muted-foreground">
+    {allTools.length} tools in {subs.length} groups. Everything runs in your browser. Your files stay on your device. Nothing is uploaded.
+  </p>
+  <p class="mt-2 text-muted-foreground">Press Ctrl+K or use the search button to find a tool by name.</p>
+
+  <h2 class="mt-8 text-2xl font-semibold">Tool groups</h2>
+  <div class="mt-4">
+    <CardGrid items={cards} label="Tool groups" />
+  </div>
+
+  <h2 class="mt-12 text-2xl font-semibold">All tools by group</h2>
+  {
+    subs.map((s) => (
       <section class="mt-6" aria-labelledby={`g-${s.id}`}>
-        <h3 id={`g-${s.id}`} class="text-xl font-semibold"><a class="underline-offset-4 hover:underline" href={s.path}>{s.name}</a></h3>
-        <ul class="mt-2 flex flex-wrap gap-2">
+        <h3 id={`g-${s.id}`} class="text-xl font-semibold">
+          <a class="underline-offset-4 hover:underline" href={s.path}>{s.name}</a>
+        </h3>
+        <ul class="mt-2 columns-1 gap-6 sm:columns-2 lg:columns-3">
           {s.tools.map((t) => (
-            <li><a class="inline-block rounded-full border px-3 py-1 text-sm hover:bg-muted" href={t.path}>{t.name}</a></li>
+            <li class="py-0.5">
+              <a class="underline-offset-4 hover:underline" href={t.path}>{t.name}</a>
+            </li>
           ))}
         </ul>
       </section>
-    ))}
-    <p class="mt-10 text-muted-foreground">Looking for finance calculators such as EMI, SIP and tax? They live in <a class="underline underline-offset-4" href="/money/">Money</a>.</p>
-    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
-  </main>
+    ))
+  }
+  <p class="mt-10 text-muted-foreground">
+    Looking for finance calculators such as EMI, SIP and tax? They live in <a class="underline underline-offset-4" href="/money/">Money</a>.
+  </p>
 </BaseLayout>
