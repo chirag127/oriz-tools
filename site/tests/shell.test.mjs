@@ -37,10 +37,10 @@ test('one search only: no page search box', () => {
   assert.doesNotMatch(html, /type="search"/);
 });
 
-test('kit footer says AGPL-3.0-or-later, links Cookies, and no MIT', () => {
+test('kit footer says MIT, links Cookies, and no AGPL', () => {
   const footer = block(/<footer[\s\S]*?<\/footer>/);
-  assert.match(footer, /AGPL-3\.0-or-later/);
+  assert.match(footer, /\bMIT\b/);
   assert.match(footer, /href="\/legal\/cookies\/"[^>]*>Cookies</);
-  assert.doesNotMatch(html, /\bMIT\b/);
+  assert.doesNotMatch(html, /\bAGPL\b/);
   assert.doesNotMatch(html, /Cookie policy/);
 });
