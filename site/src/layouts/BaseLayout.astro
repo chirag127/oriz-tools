@@ -1,7 +1,7 @@
 ---
 // Tools hub layout: the kit PageFrame with this site's header, sidebar (the 12 tool groups) and footer.
 import '~/styles/global.css';
-import PageFrame from '@chirag127/oriz-shell/PageFrame.astro';
+import PageFrame from '@chirag127/oriz-astro/PageFrame.astro';
 import { allTools, subs } from '~/data/tools';
 
 interface Props { title?: string; description?: string; jsonLd?: Record<string, unknown>[] }
@@ -36,9 +36,18 @@ const more = [
   siteName="Oriz Tools"
   siteUrl="https://oriz.in"
   jsonLd={jsonLd}
-  header={{ name: 'Oriz Tools', homeHref: '/tools/', section: 'Tools', nav, searchItems }}
+  header={{ name: 'Oriz Tools', homeHref: '/tools/', nav, searchItems }}
   sidebar={sidebar}
   footer={{
+    home: { label: 'Oriz home', href: '/' },
+    copyright: `© ${new Date().getFullYear()} Oriz by Chirag Singhal. Open source under `,
+    sourceHref: 'https://github.com/chirag127/oriz-tools',
+    legal: [
+        { label: 'Privacy policy', href: '/legal/privacy/' },
+        { label: 'Terms of use', href: '/legal/terms/' },
+        { label: 'Cookies', href: '/legal/cookies/' },
+      ],
+      license: 'MIT',
     name: 'Oriz Tools',
     blurb: 'Free tools that run in your browser.',
     sectionTitle: 'Tool groups',

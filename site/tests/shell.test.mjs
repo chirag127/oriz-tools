@@ -39,7 +39,9 @@ test('one search only: no page search box', () => {
 
 test('kit footer says MIT, links Cookies, and no AGPL', () => {
   const footer = block(/<footer[\s\S]*?<\/footer>/);
-  assert.match(footer, /\bMIT\b/);
+  assert.match(footer, /href="\/"[^>]*>Oriz home<\/a>/);
+  assert.match(footer, /© \d{4} Oriz by Chirag Singhal\. Open source under/);
+  assert.match(footer, /href="https:\/\/github\.com\/chirag127\/oriz-tools"[^>]*>MIT<\/a>/);
   assert.match(footer, /href="\/legal\/cookies\/"[^>]*>Cookies</);
   assert.doesNotMatch(html, /\bAGPL\b/);
   assert.doesNotMatch(html, /Cookie policy/);
