@@ -1,0 +1,68 @@
+{
+  "name": "tools",
+  "out": "C:\\ws\\repos\\own\\public\\oriz-site\\subs\\oriz-tools\\site\\out",
+  "build": "pass",
+  "test": {
+    "command": "node --test tests/shell.test.mjs",
+    "status": 0,
+    "signal": null,
+    "tail": "✔ header is the kit header with no pills and nothing sticky (1.2507ms)\n✔ kit sidebar lists the 12 tool groups (0.371ms)\n✔ hub cards are kit link cards with a description each (1.5375ms)\n✔ one search only: no page search box (0.2509ms)\n✔ kit footer says MIT, links Cookies, and no AGPL (0.7221ms)\nℹ tests 5\nℹ suites 0\nℹ pass 5\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 261.1457\n"
+  },
+  "files": 6,
+  "treeSha256": "9cd25e275143e5d52498afb1491d1074e2876bce68146737e4abf0c3a9257830",
+  "noticeSha256": "6506dde65302c2e8e70ec12c15df56f0f9190c97e5e425287be6989553d40b98",
+  "inventory": [
+    {
+      "file": "THIRD_PARTY_NOTICES.txt",
+      "sha256": "6506dde65302c2e8e70ec12c15df56f0f9190c97e5e425287be6989553d40b98"
+    },
+    {
+      "file": "index.html",
+      "sha256": "104c1d92976777ea5cdf990eea89e734ed26d81fe98d7b81c3adcc5c7a5eac8f"
+    },
+    {
+      "file": "tools/_astro/client.BAz-NuVa.js",
+      "sha256": "da85546ee50ac652c8cb079eae1cd206daf6a226900601e7a609df2bc2e89d89"
+    },
+    {
+      "file": "tools/_astro/command-palette.DU_CPc4p.js",
+      "sha256": "63a452a0f433ddd2830caeb2fd01041ea3d1213b37c551b925feb91fd5a720b8"
+    },
+    {
+      "file": "tools/_astro/index.BPsT-ZNH.css",
+      "sha256": "a28a4caceacbff48cb344f5dc6dcf3d69fa2bcf8c2204ce80679c10be573940d"
+    },
+    {
+      "file": "tools/_astro/react-dom.CgtijkOq.js",
+      "sha256": "c9017dc210909c12a8aca59b025c18ff17b36f4ba84101fa4fb2aca8ae06d137"
+    }
+  ],
+  "pages": [
+    {
+      "file": "index.html",
+      "canonical": "https://oriz.in/tools/",
+      "initializer": true,
+      "header": true,
+      "main": true,
+      "footer": true,
+      "noticeLink": true,
+      "assets": [
+        "/tools/_astro/index.BPsT-ZNH.css"
+      ],
+      "missing": []
+    }
+  ],
+  "stagePriority": [
+    "out"
+  ],
+  "checks": {
+    "indexCanonical": true,
+    "pages": true,
+    "notice": true,
+    "priority": true
+  },
+  "noticePostbuild": {
+    "sourceOutputEqual": true,
+    "reason": "Reviewed AriaKit attribution aligned to settled Watch Order notice and copied after build"
+  }
+}

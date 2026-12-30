@@ -1,0 +1,181 @@
+{
+  "name": "tools",
+  "out": "C:/ws/repos/own/public/oriz-site/subs/oriz-tools/site/out",
+  "files": 5,
+  "treeSha256": "4182f81cda6f602542b849427f28eba715d508eb370dbeb6cf26ddb306946d38",
+  "inventory": [
+    {
+      "file": "index.html",
+      "sha256": "0afa732772b886002065fb571a9f1597bc3ceacf97324677e93c022b90bd30ef"
+    },
+    {
+      "file": "tools/_astro/client.BAz-NuVa.js",
+      "sha256": "da85546ee50ac652c8cb079eae1cd206daf6a226900601e7a609df2bc2e89d89"
+    },
+    {
+      "file": "tools/_astro/command-palette.DU_CPc4p.js",
+      "sha256": "63a452a0f433ddd2830caeb2fd01041ea3d1213b37c551b925feb91fd5a720b8"
+    },
+    {
+      "file": "tools/_astro/index.D1IkjwWd.css",
+      "sha256": "8cfb8a7e3b8a9f05d2920bd999566261b742bf29a5eaf45a8577b19a2219a882"
+    },
+    {
+      "file": "tools/_astro/react-dom.CgtijkOq.js",
+      "sha256": "c9017dc210909c12a8aca59b025c18ff17b36f4ba84101fa4fb2aca8ae06d137"
+    }
+  ],
+  "html": [
+    {
+      "file": "index.html",
+      "initializer": true,
+      "header": true,
+      "main": true,
+      "footer": true,
+      "assets": [
+        "/tools/_astro/index.D1IkjwWd.css"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "choice": "unset",
+      "initial": {
+        "dark": false,
+        "scheme": "light",
+        "writes": [],
+        "overflow": false,
+        "header": true,
+        "main": true,
+        "footer": true
+      },
+      "navigation": true
+    },
+    {
+      "choice": "invalid",
+      "initial": {
+        "dark": false,
+        "scheme": "light",
+        "writes": [],
+        "overflow": false,
+        "header": true,
+        "main": true,
+        "footer": true
+      }
+    },
+    {
+      "choice": "blocked",
+      "initial": {
+        "dark": false,
+        "scheme": "light",
+        "writes": [],
+        "overflow": false,
+        "header": true,
+        "main": true,
+        "footer": true
+      }
+    },
+    {
+      "choice": "light",
+      "initial": {
+        "dark": false,
+        "scheme": "light",
+        "writes": [],
+        "overflow": false,
+        "header": true,
+        "main": true,
+        "footer": true
+      },
+      "reload": {
+        "dark": false,
+        "scheme": "light",
+        "writes": [],
+        "overflow": false,
+        "header": true,
+        "main": true,
+        "footer": true
+      },
+      "mobile": {
+        "dark": false,
+        "scheme": "light",
+        "writes": [],
+        "overflow": false,
+        "header": true,
+        "main": true,
+        "footer": true
+      }
+    },
+    {
+      "choice": "dark",
+      "initial": {
+        "dark": true,
+        "scheme": "dark",
+        "writes": [],
+        "overflow": false,
+        "header": true,
+        "main": true,
+        "footer": true
+      },
+      "reload": {
+        "dark": true,
+        "scheme": "dark",
+        "writes": [],
+        "overflow": false,
+        "header": true,
+        "main": true,
+        "footer": true
+      },
+      "mobile": {
+        "dark": true,
+        "scheme": "dark",
+        "writes": [],
+        "overflow": false,
+        "header": true,
+        "main": true,
+        "footer": true
+      }
+    },
+    {
+      "choice": "system",
+      "initial": {
+        "dark": true,
+        "scheme": "dark",
+        "writes": [],
+        "overflow": false,
+        "header": true,
+        "main": true,
+        "footer": true
+      },
+      "osLight": {
+        "dark": false,
+        "scheme": "light",
+        "writes": [],
+        "overflow": false,
+        "header": true,
+        "main": true,
+        "footer": true
+      },
+      "reload": {
+        "dark": false,
+        "scheme": "light",
+        "writes": [],
+        "overflow": false,
+        "header": true,
+        "main": true,
+        "footer": true
+      },
+      "osDark": {
+        "dark": true,
+        "scheme": "dark",
+        "writes": [],
+        "overflow": false,
+        "header": true,
+        "main": true,
+        "footer": true
+      }
+    }
+  ],
+  "stagePriority": [
+    "out"
+  ]
+}

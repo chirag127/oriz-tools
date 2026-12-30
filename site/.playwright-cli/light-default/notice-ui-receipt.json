@@ -1,0 +1,11 @@
+{
+  "name": "tools",
+  "canonical": "https://oriz.in/tools/",
+  "light": true,
+  "startupWrites": [],
+  "href": "/tools/THIRD_PARTY_NOTICES.txt",
+  "status": 200,
+  "noticeSha256": "b48ac8b9bb8e838c8262749f15c19f5c13f2e463438e830a592269c29c1d079b",
+  "matchesFile": true,
+  "pass": true
+}
